@@ -1,0 +1,56 @@
+body{
+    padding: 0rem;
+    font-family: Roboto, sans-serif;
+
+}
+
+.profile{
+    border-radius: 600px;
+    text-align: center;
+}
+
+
+.container{
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    background-color: rgb(50, 50, 50);
+    width: 500px;
+    margin: auto;
+}
+
+.name{
+    text-align: center;
+}
+
+
+h1{
+    font-size: 35px;
+    color: white;   
+    margin-bottom: 10px;
+}
+
+h3{
+    font-size: 19px;
+    color: rgb(187, 187, 4);
+    margin-top: 0px;
+    margin-bottom: 40px;
+}
+
+h4{
+    font-size: 17px;
+    color: rgb(115, 109, 109);
+    
+}
+
+.media-handle{
+    text-align: center;
+}
+
+h5{
+    font-size: 20px;
+    color: white;
+    background-color: rgb(90, 90, 90);
+    border-radius: 6px;
+    padding: 8px;
+}
